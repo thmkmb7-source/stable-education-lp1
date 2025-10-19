@@ -1,0 +1,2 @@
+const nav=document.getElementById('nav');const hamburger=document.getElementById('hamburger');if(hamburger&&nav){hamburger.addEventListener('click',()=>{const expanded=hamburger.getAttribute('aria-expanded')==='true';hamburger.setAttribute('aria-expanded',String(!expanded));nav.classList.toggle('show');});}
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{const id=a.getAttribute('href');const el=document.querySelector(id);if(el){e.preventDefault();el.scrollIntoView({behavior:'smooth'});nav&&nav.classList.remove('show');}});});
